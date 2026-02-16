@@ -1,0 +1,201 @@
+Student_ID,Age,Gender,Course,Year,Daily_Usage_Hours,Social_Media_Hours,Study_App_Hours,Gaming_Hours,Video_Streaming_Hours,Sleep_Hours,Screen_Time_Before_Bed,Data_Usage_GB,Preferred_App,Academic_Performance
+1,23,female,ECE,3,12,1,1,3,0,5,no,3.22,gaming,6.01
+2,23,female,ECE,3,6,3,2,4,4,9,yes,2.68,video streaming,9.56
+3,23,male,ECE,2,2,3,2,3,3,8,no,3.21,social media,8.29
+4,22,male,ME,1,10,5,1,3,3,8,yes,3.24,social media,2.44
+5,18,male,CSE,3,12,4,1,2,3,5,no,2.61,video streaming,4.55
+6,21,male,CE,3,11,1,0,4,2,6,yes,4.79,social media,2.2
+7,21,female,CE,3,6,0,3,2,2,6,yes,3.26,social media,5.37
+8,25,female,CSE,3,2,5,2,3,4,6,yes,1.6,study apps,6.83
+9,18,female,ECE,3,9,4,1,4,0,7,no,0.51,video streaming,5.99
+10,23,male,CSE,2,11,2,3,1,2,8,no,3.77,study apps,9.34
+11,25,male,ME,3,10,3,2,4,2,9,yes,4.58,video streaming,1.7
+12,22,male,ECE,3,7,2,3,2,2,5,yes,3.07,study apps,4.03
+13,24,male,CSE,4,8,2,3,3,1,6,no,2.48,gaming,3.14
+14,22,female,ME,2,7,4,2,3,0,9,yes,4.53,video streaming,8.68
+15,23,male,ECE,1,9,3,1,3,0,8,yes,3.62,gaming,1.99
+16,24,female,ME,3,10,4,0,4,4,7,yes,0.56,video streaming,1.99
+17,25,male,CE,1,7,4,2,1,2,8,no,1.85,video streaming,1.24
+18,23,male,ECE,3,3,2,1,0,2,5,yes,3.81,study apps,6.59
+19,25,male,ECE,3,11,5,1,4,2,7,no,2.91,gaming,2.89
+20,21,female,ECE,3,5,4,2,2,1,5,no,3.05,social media,1.96
+21,23,female,ME,1,7,0,1,3,2,8,no,1.77,gaming,5.93
+22,19,male,CSE,3,11,1,2,4,3,4,yes,2.57,video streaming,1.95
+23,22,female,CE,3,10,2,0,1,1,7,yes,3.78,study apps,5.95
+24,18,female,CSE,2,1,1,2,4,2,4,yes,2.21,study apps,9.14
+25,19,female,CE,2,10,2,2,0,4,8,no,4.69,video streaming,9.14
+26,25,male,CE,3,2,3,1,1,4,6,no,1.9,gaming,2.39
+27,23,female,CE,3,1,5,2,3,4,6,yes,0.63,video streaming,2.75
+28,25,male,ME,3,3,3,0,1,4,7,no,4.46,gaming,2.35
+29,22,male,CSE,4,5,1,0,4,1,8,no,4.43,video streaming,2.71
+30,21,male,CSE,4,11,0,2,1,3,6,no,2.87,study apps,3.74
+31,25,male,CSE,3,2,4,1,0,0,4,yes,0.71,study apps,8.96
+32,19,male,CSE,2,3,2,3,2,1,8,no,4.22,video streaming,1.18
+33,22,male,ECE,3,9,5,1,2,1,4,yes,2.23,gaming,0.99
+34,22,female,CE,4,8,1,1,3,1,5,yes,4.74,study apps,0.36
+35,22,female,ME,1,1,1,2,2,3,6,yes,1.93,social media,5.84
+36,20,male,ME,1,2,3,1,4,2,8,no,1.13,social media,8.53
+37,18,female,ECE,3,2,2,1,2,1,7,yes,3.72,social media,4.03
+38,18,female,CE,4,12,3,0,3,0,8,yes,1.52,gaming,4.45
+39,20,male,ECE,3,9,5,3,4,4,6,no,1.0,social media,7.09
+40,23,male,ME,3,12,5,3,2,4,8,no,3.33,video streaming,4.59
+41,21,female,ECE,3,9,5,1,1,2,9,no,1.81,gaming,9.03
+42,24,female,CE,2,2,5,0,1,0,6,yes,2.05,gaming,7.07
+43,25,female,ME,1,1,2,0,3,0,5,yes,1.81,video streaming,2.97
+44,19,female,ME,3,12,3,1,2,0,9,no,2.58,social media,1.39
+45,21,female,CSE,3,12,0,3,0,1,5,yes,2.48,gaming,7.03
+46,25,male,ME,1,10,0,3,3,4,7,no,2.21,social media,9.66
+47,18,male,CE,4,9,1,3,2,1,8,yes,2.99,gaming,1.33
+48,20,male,CE,1,12,5,1,0,4,6,yes,3.94,social media,4.93
+49,19,male,ME,3,1,5,0,2,2,7,yes,0.99,social media,4.28
+50,18,male,CSE,3,4,4,1,4,2,7,no,0.92,video streaming,2.02
+51,21,male,CE,4,12,5,2,3,4,6,no,0.74,study apps,4.6
+52,24,female,CSE,1,4,0,1,3,0,9,no,4.2,social media,1.37
+53,23,female,CSE,1,1,3,3,3,1,9,yes,0.66,study apps,1.12
+54,25,male,ECE,1,10,3,0,4,4,4,no,1.67,video streaming,8.94
+55,22,female,ECE,2,11,0,1,1,1,9,yes,4.41,social media,8.25
+56,18,female,ECE,1,2,4,1,3,0,9,no,0.84,video streaming,3.85
+57,18,female,CSE,2,5,2,0,2,4,6,no,3.5,social media,7.12
+58,22,male,ME,4,9,0,0,0,0,4,yes,3.19,gaming,8.48
+59,21,female,ME,4,10,3,2,4,1,4,no,3.73,social media,4.03
+60,24,female,CE,2,3,5,1,1,1,6,no,0.97,gaming,6.93
+61,24,female,CE,1,5,1,1,3,4,4,no,2.55,social media,9.11
+62,24,female,CE,4,5,2,3,4,4,4,no,3.6,study apps,3.23
+63,25,male,ME,1,10,1,1,4,1,6,no,4.76,gaming,2.58
+64,21,male,ME,4,7,4,1,1,1,6,no,3.23,social media,3.32
+65,23,male,ECE,1,6,4,1,3,3,9,yes,4.93,study apps,5.45
+66,25,female,CE,2,3,0,3,2,1,9,yes,0.88,video streaming,2.24
+67,24,female,ME,2,5,2,2,2,3,8,yes,2.28,study apps,7.2
+68,21,female,CE,3,2,1,2,0,4,8,yes,4.77,gaming,7.29
+69,23,male,ME,3,7,2,3,1,4,5,no,2.53,gaming,3.14
+70,19,female,ME,3,1,0,3,1,3,7,no,4.1,study apps,0.68
+71,23,male,ECE,4,11,3,1,3,2,8,yes,1.74,video streaming,7.48
+72,23,female,CE,4,11,5,1,1,1,5,no,3.24,video streaming,2.3
+73,20,female,ME,1,2,4,3,1,1,8,yes,2.84,social media,9.28
+74,23,male,CE,4,10,5,1,4,3,6,yes,2.45,social media,0.72
+75,22,female,ME,4,12,1,0,4,2,8,no,4.66,study apps,5.06
+76,24,male,ECE,4,4,0,1,3,2,5,no,4.54,gaming,3.04
+77,20,female,ECE,2,3,1,1,3,4,4,yes,4.61,video streaming,0.59
+78,25,male,CE,3,7,2,3,1,0,4,no,1.29,social media,8.24
+79,22,male,ECE,3,11,5,3,0,2,7,no,0.63,video streaming,2.39
+80,21,female,CE,2,4,5,0,0,3,5,no,3.71,social media,3.91
+81,21,male,ECE,3,7,4,2,0,1,6,yes,1.55,study apps,0.78
+82,22,male,CSE,4,2,0,3,4,0,8,yes,0.54,social media,9.2
+83,18,male,CE,3,3,5,1,4,1,5,no,4.97,social media,1.59
+84,19,female,ECE,4,5,1,0,4,4,7,yes,4.13,social media,2.95
+85,23,female,ME,1,5,2,3,4,1,7,no,3.75,study apps,6.45
+86,21,female,ME,1,6,2,2,4,3,5,no,3.43,video streaming,6.8
+87,24,female,CE,1,12,0,2,2,4,8,yes,0.51,gaming,0.06
+88,22,male,ECE,2,8,4,0,2,2,8,yes,2.51,gaming,2.75
+89,24,male,CE,3,11,3,0,2,0,4,yes,2.87,video streaming,9.72
+90,23,male,ME,4,6,5,0,1,0,9,no,2.1,video streaming,8.32
+91,24,male,CSE,2,8,4,0,1,4,7,no,4.47,study apps,2.68
+92,19,female,CSE,1,6,3,0,3,2,5,no,2.13,video streaming,7.95
+93,22,male,CSE,4,4,5,1,2,4,4,no,0.53,study apps,2.44
+94,24,female,ECE,4,11,1,3,1,2,7,yes,0.83,video streaming,9.72
+95,23,male,ECE,4,4,4,2,0,4,6,no,2.13,video streaming,3.16
+96,23,male,CE,3,10,1,0,3,0,4,no,1.99,social media,8.31
+97,19,female,CE,4,10,5,2,0,0,5,no,2.76,social media,0.93
+98,24,female,CE,3,9,5,2,1,4,4,yes,3.4,social media,2.02
+99,21,male,CE,3,3,2,1,0,2,9,no,4.88,gaming,4.69
+100,24,male,ECE,1,10,0,0,0,4,9,yes,1.19,study apps,5.15
+101,23,female,CE,4,6,4,3,1,1,9,yes,4.36,gaming,6.18
+102,19,male,ECE,1,5,3,3,0,4,4,yes,1.5,video streaming,1.84
+103,18,male,ME,2,6,5,3,3,3,8,yes,1.4,social media,1.82
+104,25,male,CE,1,8,1,0,2,4,9,yes,3.02,social media,8.72
+105,19,female,ECE,1,6,3,2,0,2,9,no,4.88,social media,4.57
+106,25,female,ME,2,12,0,1,0,1,8,yes,2.62,video streaming,6.66
+107,22,male,ME,1,8,1,2,2,4,6,yes,0.64,video streaming,3.03
+108,21,female,ECE,4,6,5,0,1,4,5,no,1.12,gaming,5.45
+109,25,female,CE,1,7,2,0,2,2,8,no,3.94,social media,5.71
+110,24,male,ME,3,5,0,1,1,4,6,yes,4.98,social media,8.97
+111,24,female,CSE,1,1,5,2,2,0,9,no,4.73,gaming,8.39
+112,25,male,ECE,4,12,0,2,1,0,5,no,1.48,gaming,6.37
+113,18,male,CSE,3,1,2,0,4,3,7,yes,4.6,video streaming,8.09
+114,19,female,CSE,3,11,0,2,4,4,6,yes,3.67,study apps,5.68
+115,21,female,CE,4,12,1,3,2,3,4,no,2.43,study apps,9.11
+116,23,male,CSE,1,10,1,3,3,3,9,yes,3.27,study apps,2.2
+117,20,male,CSE,4,5,2,2,2,3,4,no,2.15,gaming,2.68
+118,22,female,ME,4,3,1,2,3,3,7,yes,0.64,gaming,9.46
+119,21,female,ECE,3,1,3,0,2,2,4,yes,0.52,gaming,4.18
+120,21,male,CE,1,12,2,0,2,3,7,no,4.4,social media,7.61
+121,24,female,ME,3,12,1,0,4,1,5,yes,1.91,gaming,6.65
+122,21,male,CE,3,2,4,2,4,2,8,yes,0.89,video streaming,7.07
+123,24,female,CE,3,8,1,3,3,4,8,no,4.94,gaming,4.39
+124,18,female,ECE,3,10,3,3,1,1,9,no,1.87,video streaming,1.77
+125,20,male,ECE,2,12,1,2,1,3,6,yes,4.27,social media,3.59
+126,20,female,CSE,1,1,4,3,4,0,8,yes,0.71,video streaming,4.4
+127,18,male,CSE,2,5,4,0,1,0,5,yes,3.23,gaming,7.73
+128,19,male,CE,2,11,4,0,3,4,4,yes,3.87,video streaming,0.34
+129,19,male,CSE,3,7,0,1,2,2,4,yes,2.32,gaming,3.86
+130,20,female,CSE,2,12,1,1,3,2,9,no,0.81,gaming,2.39
+131,18,female,ME,3,7,2,2,1,4,8,no,3.06,social media,4.62
+132,20,female,ME,3,12,5,1,3,1,6,yes,4.6,gaming,4.08
+133,20,female,CE,3,1,4,1,4,4,9,yes,3.13,gaming,6.77
+134,24,male,CE,3,1,2,1,2,3,8,no,1.97,video streaming,7.37
+135,22,female,CE,1,8,3,2,4,0,9,no,2.74,study apps,5.44
+136,19,male,ME,4,9,1,0,3,3,4,yes,1.55,gaming,9.7
+137,22,male,CE,2,6,2,3,0,1,9,yes,2.69,video streaming,5.59
+138,25,male,CSE,2,11,0,0,1,4,9,yes,2.75,social media,7.5
+139,20,male,ECE,3,2,5,1,4,3,4,yes,3.32,social media,2.1
+140,19,male,CE,2,8,4,2,1,3,5,yes,4.55,study apps,7.14
+141,18,male,ME,4,1,5,0,3,0,5,yes,2.28,video streaming,2.26
+142,19,male,ECE,2,10,4,0,0,0,7,yes,0.55,social media,7.15
+143,19,male,CSE,3,3,5,3,4,2,5,no,3.63,video streaming,8.53
+144,21,male,CE,1,8,5,1,4,3,9,yes,1.35,gaming,0.62
+145,24,female,CSE,2,3,0,2,0,1,4,yes,1.19,gaming,3.09
+146,22,female,CE,4,11,5,2,1,2,6,yes,1.37,video streaming,0.43
+147,20,male,ECE,1,8,1,3,3,0,7,yes,2.49,study apps,9.21
+148,19,male,CE,4,8,3,0,1,1,6,no,3.35,video streaming,9.76
+149,18,female,CSE,4,1,3,3,0,4,9,yes,2.99,social media,3.56
+150,18,female,CE,4,2,3,2,1,0,7,no,4.29,video streaming,9.38
+151,21,female,ME,2,12,4,2,4,1,6,yes,1.51,study apps,8.04
+152,20,male,ECE,3,9,0,1,2,1,4,yes,1.51,gaming,6.72
+153,24,female,ME,1,7,5,2,2,3,6,yes,1.61,gaming,0.58
+154,19,female,ECE,2,1,2,1,1,4,5,no,3.39,gaming,7.01
+155,23,male,ECE,1,4,5,0,1,3,9,no,1.24,gaming,4.58
+156,19,male,CSE,1,10,2,1,1,0,9,yes,3.13,social media,6.31
+157,19,female,CSE,4,8,1,3,1,4,8,yes,4.29,social media,2.1
+158,21,male,ECE,3,6,5,0,2,0,6,yes,1.23,gaming,0.57
+159,24,female,CE,3,7,5,2,2,0,9,yes,3.02,gaming,4.15
+160,21,female,CE,4,6,4,2,2,3,7,yes,2.23,study apps,8.57
+161,23,male,CE,1,2,1,3,0,3,9,no,1.59,social media,5.5
+162,25,female,CE,4,10,2,2,0,2,9,no,0.62,gaming,2.4
+163,23,female,CE,1,1,3,1,0,1,7,yes,3.52,study apps,1.83
+164,18,female,ECE,2,9,4,1,2,4,8,no,3.14,video streaming,3.6
+165,22,male,ME,3,12,3,1,0,2,4,yes,3.03,study apps,5.32
+166,25,male,CE,3,3,5,1,0,4,5,yes,3.57,social media,0.05
+167,20,male,ECE,3,2,2,2,1,0,7,yes,3.18,social media,8.27
+168,18,female,CSE,3,5,4,1,1,0,5,yes,3.86,video streaming,5.99
+169,20,female,ECE,2,12,5,3,2,2,8,no,1.65,gaming,3.67
+170,24,female,CSE,3,9,5,0,0,2,9,yes,3.07,video streaming,0.98
+171,20,female,ME,2,1,3,2,0,2,9,no,3.73,study apps,3.52
+172,18,male,CSE,1,1,1,0,0,4,4,no,2.93,video streaming,6.15
+173,23,male,ECE,1,8,1,2,4,1,9,no,1.6,video streaming,7.73
+174,20,male,CE,4,11,2,0,0,3,6,yes,4.04,social media,1.7
+175,23,male,CSE,4,12,2,3,2,1,8,no,3.13,study apps,6.26
+176,20,female,CSE,2,8,1,2,3,4,9,no,3.93,social media,5.99
+177,20,male,ME,3,9,5,0,1,3,4,yes,4.61,video streaming,5.1
+178,18,female,ME,4,11,3,2,0,4,8,yes,3.26,gaming,9.13
+179,19,male,ME,4,1,1,1,3,3,9,no,3.54,video streaming,0.12
+180,21,male,ECE,1,6,4,0,3,0,8,no,1.22,social media,2.93
+181,20,female,CE,2,1,0,2,2,0,9,no,2.05,gaming,7.75
+182,20,female,CE,2,10,0,0,0,3,5,no,3.48,social media,5.89
+183,20,male,CE,4,1,3,1,4,0,7,yes,4.45,video streaming,5.92
+184,18,female,CE,2,4,3,1,2,2,4,no,3.98,gaming,1.42
+185,25,female,CSE,4,3,0,0,3,2,8,yes,4.01,social media,6.41
+186,25,female,ME,1,12,0,1,4,1,9,no,4.99,social media,3.06
+187,18,female,CE,2,3,2,3,0,1,5,yes,3.41,video streaming,7.77
+188,20,male,ECE,4,1,5,3,0,4,8,yes,3.04,study apps,4.26
+189,19,female,CSE,4,10,1,1,1,4,4,yes,3.35,study apps,4.25
+190,23,male,CE,3,8,0,0,0,0,4,no,2.9,gaming,4.62
+191,23,female,CSE,3,11,2,1,2,2,4,yes,4.29,study apps,2.87
+192,23,female,CSE,3,2,0,2,0,4,7,yes,4.86,video streaming,7.59
+193,22,female,CSE,1,9,0,3,3,0,4,yes,3.15,gaming,7.58
+194,25,female,ME,4,12,3,2,1,0,4,no,2.56,social media,3.88
+195,21,female,ECE,1,7,2,3,4,0,9,no,4.49,gaming,6.71
+196,21,male,CE,4,7,2,3,1,4,7,yes,4.78,social media,5.48
+197,25,female,ECE,1,9,3,1,2,0,5,no,1.88,study apps,7.39
+198,22,male,CE,4,3,0,3,4,2,5,yes,2.4,video streaming,9.18
+199,23,male,ME,2,8,5,2,1,3,7,yes,1.34,gaming,0.73
+200,25,female,CSE,2,1,1,2,3,3,5,no,1.8,gaming,0.4
